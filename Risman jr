@@ -1,0 +1,26 @@
+# atara bagian list dan bagian tuple
+#   " BAGIAN LIST "
+# List: Struktur data yang fleksibel dan bisa diubah
+daftar_harga = [12000, 24000, 36000]  # Harga dalam Rupiah
+print("Daftar harga awal (IDR):", daftar_harga)
+# Menambahkan harga baru ke dalam list
+daftar_harga.append(48000)
+print("Daftar harga setelah penambahan (IDR):", daftar_harga)
+# Memodifikasi harga item
+daftar_harga[0] = 60000  # Mengubah harga item pertama
+print("Daftar harga setelah modifikasi item pertama (IDR):", daftar_harga)
+# Menghapus harga dari list
+daftar_harga.remove(24000)  # Menghapus harga dengan nilai 24000
+print("Daftar harga setelah penghapusan item (IDR):", daftar_harga)
+#    "BAGIAN TUPLE "
+# Tuple: Struktur data yang tidak bisa diubah
+catatan_keuangan = (7000, 14000, 21000)  # Catatan keuangan dalam Rupiah
+print("\nCatatan keuangan awal (IDR):", catatan_keuangan)
+# Tuple tidak mendukung perubahan item
+# catatan_keuangan.append(28000)  # Ini akan menghasilkan error
+# Mengakses item tuple
+print("Item catatan keuangan pada index 1 (IDR):", catatan_keuangan[1])
+# Menggabungkan tuple (menghasilkan tuple baru)
+catatan_keuangan_baru = catatan_keuangan + (28000, 35000)
+print("Catatan keuangan hasil penggabungan (IDR):", catatan_keuangan_baru)
+#catatan kesimpulannya adalah List dan Tuple adalah dua struktur data penting dalam Python. Perbedaan utamanya terletak pada sifatnya: List bersifat *mutable* (dapat diubah), memungkinkan penambahan, perubahan, atau penghapusan elemen setelah list dibuat. Sementara itu, Tuple bersifat *immutable* (tidak dapat diubah), yang berarti elemen-elemennya tetap setelah tuple didefinisikan
